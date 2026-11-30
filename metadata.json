@@ -1,0 +1,8 @@
+{
+  "name": " ResumeLens",
+  "description": "AI Resume Analyzer and Job Portal for engineering candidates to evaluate resumes, quantify practical skills, and match with curated roles for specific companys which we want .\n",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
